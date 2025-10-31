@@ -1,0 +1,14 @@
+{
+  "name": "mongodb-bulk-processor",
+  "version": "1.0.0",
+  "description": "Process millions of MongoDB records with checkpointing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "clear": "node index.js clear",
+    "dev": "node --expose-gc index.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  }
+}
